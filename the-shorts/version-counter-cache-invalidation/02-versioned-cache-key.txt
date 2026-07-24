@@ -1,0 +1,2 @@
+key      =  q:{name}:v{version}:{argsHash}
+counter  =  ver:{name}            ->  a Redis integer; a missing counter reads as 0
